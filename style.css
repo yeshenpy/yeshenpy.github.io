@@ -521,15 +521,10 @@ p {
     --research-soft-5: #edf8f6;
 }
 
-.research-subsection-title,
-.award-category-title {
-    color: var(--decor-deep);
+.research-subsection-title {
     font-size: 15px;
     font-weight: 780;
     letter-spacing: 0.015em;
-}
-
-.research-subsection-title {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -605,10 +600,6 @@ p {
     box-shadow: 0 0 0 5px var(--item-soft);
 }
 
-.award-category-title::before {
-    background: linear-gradient(135deg, var(--decor-primary), var(--decor-secondary));
-}
-
 .research-item .text {
     color: #3d485c;
     font-size: 14px;
@@ -652,10 +643,6 @@ p {
     font-weight: 730;
 }
 
-.badge-award {
-    background: var(--red);
-}
-
 .badge-conference {
     background: var(--blue);
 }
@@ -663,11 +650,6 @@ p {
 .badge-event {
     background: #17634a;
     box-shadow: 0 4px 10px rgba(23, 99, 74, 0.24);
-}
-
-.badge-appointment {
-    background: #7f2539;
-    box-shadow: 0 4px 10px rgba(127, 37, 57, 0.24);
 }
 
 .badge-talk {
@@ -679,56 +661,22 @@ p {
     background: var(--teal);
 }
 
-.awards-section {
+.experience {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
-}
-
-.award-category {
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 12px 24px;
     margin: 0;
-    padding: 22px;
-    border: 1px solid var(--line);
-    border-radius: 11px;
-    background: #ffffff;
-    box-shadow: var(--shadow-sm);
-    transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+    color: var(--muted);
+    line-height: 1.65;
 }
 
-.award-category:hover {
-    border-color: #b9c8e5;
-    box-shadow: var(--shadow-md);
-    transform: translateY(-2px);
+.experience dt {
+    color: var(--ink);
+    font-weight: 600;
 }
 
-.award-item {
+.experience dd {
     margin: 0;
-    padding: 13px 12px;
-    border-bottom: 1px solid #e8edf4;
-}
-
-.award-item:last-child {
-    border-bottom: 0;
-}
-
-.award-title {
-    color: #333e52;
-    font-weight: 720;
-}
-
-.award-desc {
-    color: #687286;
-}
-
-.award-highlight {
-    margin: 0;
-    padding: 13px 12px;
-    border-left: 4px solid var(--gold);
-    background: #fffbec;
-}
-
-.award-highlight .award-title {
-    color: #77500b;
 }
 
 .publication {
@@ -1020,10 +968,6 @@ p {
         border-radius: 28px;
     }
 
-    .awards-section {
-        grid-template-columns: 1fr;
-    }
-
     .publication .row-media {
         width: 180px;
         height: 112px;
@@ -1088,6 +1032,15 @@ p {
     .news-item {
         flex-direction: column;
         gap: 3px;
+    }
+
+    .experience {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .experience dd + dt {
+        margin-top: 10px;
     }
 
     .quote-box,
